@@ -1,0 +1,24 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Local SQLite database & runtime uploads
+/data/
+/public/uploads/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
